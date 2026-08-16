@@ -9,7 +9,7 @@ function removeItem(cart, item) {
 }
 
 function getTotalItems(cart) {
-    cart = [{item: "", quantity: 0}];
+   // cart = [{item: "", quantity: 0}];
     return cart.map(item => item.quantity).reduce((a, b) => a + b, 0);
 }
 

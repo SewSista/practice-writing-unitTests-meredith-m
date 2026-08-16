@@ -3,7 +3,7 @@ const addItem = require('../cart.js');
     describe("addItem", function() {
         test("should add item to shopping cart",
     function(){
-        expect(addItem()).toBe();
+        expect(addItem(`${item} = "wig"`, `${quantity} = 2`)).toBe("wig", 2);
     });
 });
 
